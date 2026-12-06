@@ -224,7 +224,7 @@ Integration and end-to-end tests run against a seeded database. They read the de
 
 Built by **Muhammad Shakaib Arsalan**. Attendify started as my final-year project for my BS in Computer Science, and I kept building it into the live product at [attendify.cc](https://attendify.cc).
 
-[Portfolio](https://shakaib.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan) · [GitHub](https://github.com/shakaibarsalan)
+[Portfolio](https://shakaib.tech) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan) · [GitHub](https://github.com/shakaibarsalan)
 
 ## License
 
